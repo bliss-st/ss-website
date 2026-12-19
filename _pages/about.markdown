@@ -1,7 +1,11 @@
 ---
 layout: content
-title: About
+title: Work
 permalink: /about/
 ---
 
-Hi, I'm Serena. I post poems and other things I like here. 
+Poems:
+
+Essays:
+
+Other:
