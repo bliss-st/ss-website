@@ -5,6 +5,7 @@ permalink: /mywork/
 ---
 
 ## 2026
+* Poems in <em><a href="https://longnews.org/issue-4/serena-solin">Long News</a></em>
 * Poems in <em><a href="https://www.relegationbooks.com/article/four-poems-solin/">Relgation</a></em>
 * Part I of "Notes on Self-Reliance" in <em><a href="https://psychopomplit.com/solin__notesonselfreliance">Psychopomp</a></em>
 
