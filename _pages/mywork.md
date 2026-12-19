@@ -1,8 +1,9 @@
 ---
 layout: post
 title: Writing
-permalink: /Writing/
+permalink: /mywork/
 ---
+
 ## 2026
 * Poems in <em><a href="https://www.relegationbooks.com/article/four-poems-solin/">Relgation</a></em>
 * Part of "Notes on Self-Reliance" in <em><a href="https://psychopomplit.com/solin__notesonselfreliance">Psychopomp</a></em>
