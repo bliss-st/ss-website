@@ -6,7 +6,8 @@ permalink: /mywork/
 
 ## 2026
 * Poems in <em><a href="https://www.relegationbooks.com/article/four-poems-solin/">Relgation</a></em>
-* Part of "Notes on Self-Reliance" in <em><a href="https://psychopomplit.com/solin__notesonselfreliance">Psychopomp</a></em>
+* Part I of "Notes on Self-Reliance" in <em><a href="https://psychopomplit.com/solin__notesonselfreliance">Psychopomp</a></em>
+
 
 ## 2025
 * Poems in <em><a href="https://rampagepartypress.com/serena-solin-issue-2">Rampage Party</a></em>
