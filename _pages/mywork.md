@@ -14,7 +14,7 @@ permalink: /mywork/
 * Poems in <em><a href="https://rampagepartypress.com/serena-solin-issue-2">Rampage Party</a></em>
 
 ## 2024
-Coming soon...
+* "three white foxes..." in <em><a href="https://beautifuldayspress.com/wp-content/uploads/2024/12/WD-5-1.pdf">Works and Days</a></em>
 
 ## 2023
 Coming soon...
