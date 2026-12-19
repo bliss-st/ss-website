@@ -1,7 +1,7 @@
 # Site settings
 title: In the Solar Wind
 description: >
-    If there is something to look on <br>that does not waver <br>like mountains in the mirror of a still lake, <br>like the outline of trees in a light wind, <br>I have not seen it. <br><br>--Wendy Battin<br><br><a href="/mywork/">Writing</a>
+    If there is something to look on <br>that does not waver <br>like mountains in the mirror of a still lake, <br>like the outline of trees in a light wind, <br>I have not seen it. <br><br>--Wendy Battin<br><br><br><a href="/mywork/">Writing</a> / <a href="/about/">About</a>
 author: Serena
 email: ss3789990@gmail.com
 baseurl: "" # the subpath of your site, e.g. /blog
