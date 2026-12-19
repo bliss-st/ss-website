@@ -10,7 +10,6 @@ permalink: /mywork/
 * Poems in <em><a href="https://www.relegationbooks.com/article/four-poems-solin/">R&R</a></em>
 * Part I of "Notes on Self-Reliance" in <em><a href="https://psychopomplit.com/solin__notesonselfreliance">Psychopomp</a></em>
 
-
 ## 2025
 * Poems in <em><a href="https://rampagepartypress.com/serena-solin-issue-2">Rampage Party</a></em>
 
@@ -22,7 +21,7 @@ Coming soon...
 
 ## 2022
 * Essay on Robert Smithson's <a href="https://holtsmithsonfoundation.org/asphalt-rundown-0"><em>Asphalt Rundown</em></a>, as part of the Holt/Smithson Foundation's Scholarly Text series
-* "The Squint," forthcoming in <em>Heavy Feather</em>
+* "The Squint" in <em>Heavy Feather</em>
 * "Shift," "Click," and "From a Photograph" at <em><a href="https://tygerquarterly.com/Serena-Solin">Tyger Quarterly</a></em>
 <br>
 
