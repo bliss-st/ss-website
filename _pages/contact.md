@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Contact
-permalink: /Contact/
+permalink: /contact/
 ---
 
 ss3789990 [at] gmail 
